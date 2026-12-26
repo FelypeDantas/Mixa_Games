@@ -1,27 +1,60 @@
-# Mixa-Games
+# Mixa Games 🎮
 
-Mixa-Games é um gerenciador de jogos online no estilo Friv. Com uma coleção de 7 jogos emocionantes, oferecemos uma plataforma divertida e acessível para todos os amantes de jogos casuais.
+O **Mixa Games** reúne pequenos jogos e experiências interativas em um único catálogo. A proposta é simples: encontrar algo divertido, abrir e começar a jogar.
 
-## Jogos Disponíveis
+## ✨ O catálogo
 
-1. [**Jogo 1**](./assets/projects/DD/README.md)
-2. [**Jogo 2**](./assets/projects/JogoDaCobrinha/README.md)
-3. [**Jogo 3**](./assets/projects/Loteria/README.md)
-4. [**Jogo 4**](./assets/projects/Jogo_Da_Memoria/README.md) 
-5. [**Jogo 5**](./assets/projects/alura-Midi/README.md)
-6. [**Jogo 6**](./assets/projects/Detona_Ralph/README.md)
-7. [**Jogo 7**](./assets/projects/Jogo_Da_Memoria/README.md)
+Atualmente, o portal reúne 15 experiências em categorias como ação, aventura, clássicos, criatividade, desafios, exploração e estratégia.
 
-## Tecnologias Usadas
+- Busca por nome, descrição ou categoria.
+- Filtros por categoria.
+- Lista de favoritos salva no navegador.
+- Layout responsivo para desktop, tablet e celular.
+- Acesso a jogos hospedados no próprio projeto e a experiências externas.
 
-- HTML5
-- CSS3
-- JavaScript
+## 🚀 Como executar
 
-## Como Executar
-
-Para executar o Mixa-Games localmente, siga os passos abaixo:
+O projeto é feito com HTML, CSS e JavaScript puro. Não precisa instalar dependências.
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu_usuario/Mixa-Games.git
+   git clone https://github.com/FelypeDantas/Mixa_Games.git
+   ```
+2. Abra a pasta do projeto.
+3. Inicie um servidor local (recomendado) ou abra o `index.html` no navegador.
+
+Uma opção simples de servidor local, usando Python:
+
+```bash
+python -m http.server 8000
+```
+
+Depois, acesse http://localhost:8000.
+
+## 🧰 Tecnologias
+
+- HTML5 semântico
+- CSS3 responsivo
+- JavaScript moderno (sem framework)
+- Google Fonts para tipografia
+
+## 📁 Estrutura principal
+
+```text
+.
+├── assets/
+│   ├── css/       # Estilos do portal
+│   ├── img/       # Capas e prévias dos jogos
+│   └── projects/  # Jogos e experiências
+├── index.html
+├── script.js
+└── README.md
+```
+
+## 🤝 Contribuindo
+
+Ideias, correções e novos jogos são bem-vindos. Ao adicionar um jogo, inclua sua imagem, descrição, categoria e endereço no array `projects` em `script.js`.
+
+## 📄 Licença
+
+Consulte o arquivo [LICENSE.txt](./LICENSE.txt).

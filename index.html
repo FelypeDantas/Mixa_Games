@@ -1,29 +1,76 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mixa</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" 
-    crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10121d">
+  <meta name="description" content="Descubra jogos casuais, desafios e experiências interativas no Mixa Games. Escolha seu próximo jogo e divirta-se.">
+  <title>Mixa Games | Sua próxima diversão começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#catalogo">Pular para os jogos</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Mixa Games, página inicial">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span>MIXA<span class="brand-accent">GAMES</span></span>
+    </a>
+    <span class="header-note"><span class="status-dot"></span> Um universo de diversão</span>
+  </header>
 
-    <header>
-        <h1>🎮 Games Para se Divertir</h1>
-    </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">ARCADE • MINI GAMES • DIVERSÃO</p>
+        <h1 id="hero-title">Seu próximo<br><span>jogo favorito</span><br>está aqui.</h1>
+        <p class="hero-description">Uma coleção de experiências para testar suas habilidades, relaxar e descobrir novos desafios. Escolha um jogo e dê o play.</p>
+        <a class="hero-cta" href="#catalogo">Explorar jogos <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="game-tile tile-main">🎮</div>
+        <div class="game-tile tile-star">✦</div>
+        <div class="game-tile tile-bolt">⚡</div>
+        <div class="game-tile tile-heart">♥</div>
+        <span class="art-caption">PLAY YOUR WAY</span>
+      </div>
+    </section>
 
-    <main>
-        <section class="py-5">
-            <div class="container d-flex justify-content-center flex-wrap" id="card-container">
-            </div>
-        </section>
-    </main>
+    <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ESCOLHA SUA AVENTURA</p><h2 id="catalog-title">Explore a coleção<span class="heading-period">.</span></h2></div>
+        <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
+      </div>
 
-    <script src="./script.js"></script>
+      <div class="catalog-tools">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <span class="visually-hidden">Buscar jogos</span>
+          <input id="search-input" type="search" placeholder="Buscar um jogo..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="filter-list" id="category-filters" aria-label="Filtrar por categoria"></div>
+        <button class="favorites-toggle" id="favorites-toggle" type="button" aria-pressed="false">♡ <span>Favoritos</span></button>
+      </div>
 
+      <div class="game-grid" id="card-container" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">🕹️</span>
+        <h3>Nenhum jogo encontrado</h3>
+        <p>Tente outro nome ou limpe os filtros para continuar explorando.</p>
+        <button class="clear-filters" id="clear-filters" type="button">Limpar filtros</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">M</span><span>MIXA<span class="brand-accent">GAMES</span></span></a>
+    <p>Feito para quem acredita que sempre cabe mais uma partida.</p>
+    <span>© <span id="current-year"></span> Mixa Games</span>
+  </footer>
 </body>
 </html>
